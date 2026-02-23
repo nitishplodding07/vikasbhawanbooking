@@ -9,11 +9,7 @@ import {
   ListItemIcon,
   ListItemText,
 } from "@mui/material";
-import {
-  NavLink as RouterNavLink,
-  useNavigate,
-  Link as RouterLink,
-} from "react-router-dom";
+import { NavLink as RouterNavLink } from "react-router-dom";
 import { publicNavLinks } from "./adminMenuConfig";
 import theme from "@/theme";
 

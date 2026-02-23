@@ -39,10 +39,7 @@ export default function AvailabilityPage() {
   /* ================= DEMO SLOT LOGIC ================= */
   // You can replace this later with API/backend data
 
-  const getSlotStatus = (
-    slotId: string,
-    targetDate: Dayjs | null,
-  ): SlotStatus => {
+  const getSlotStatus = (targetDate: Dayjs | null): SlotStatus => {
     if (!targetDate) return "available";
 
     const day = targetDate.date();
@@ -62,13 +59,13 @@ export default function AvailabilityPage() {
         id: "slot1",
         name: "Slot 1: Morning / Noon",
         time: "09:00 AM – 02:00 PM",
-        status: getSlotStatus("slot1", date),
+        status: getSlotStatus(date),
       },
       {
         id: "slot2",
         name: "Slot 2: Evening",
         time: "05:00 PM – 10:00 PM",
-        status: getSlotStatus("slot2", date),
+        status: getSlotStatus(date),
       },
     ],
     [date],

@@ -1,6 +1,6 @@
 import axios, { type AxiosError, type AxiosResponse } from "axios";
 import { getCookie, clearCookies } from "../utils/cookies";
-import { API_URL } from "../lib/config";
+import { API_URL } from "@/lib/config";
 import { clearSession, getSession } from "./session";
 
 // Create axios instance

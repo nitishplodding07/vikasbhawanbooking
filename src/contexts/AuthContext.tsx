@@ -96,8 +96,6 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({
     username: string,
     password: string,
     isLogin: boolean,
-    isSuper: boolean,
-    userRole?: string,
   ) => {
     try {
       const role = "admin";
